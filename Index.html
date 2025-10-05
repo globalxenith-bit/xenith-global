@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xenith Global | Your Single Horizon for Infinite Solutions</title>
+    <style>
+        /* CSS Reset and Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #1A202C; /* Dark Background */
+            color: #F7FAFC; /* Light Text */
+            scroll-behavior: smooth;
+        }
+        
+        /* Utility Classes */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* --- 1. HERO SECTION STYLES --- */
+        #hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background-image: url('placeholder-network-bg.jpg'); /* REPLACE with a high-res abstract network image */
+            background-size: cover;
+            background-position: center;
+            /* Optional: Add a subtle overlay for better text readability */
+            box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.6);
+        }
+
+        .hero-content {
+            z-index: 10;
+            padding: 40px;
+        }
+
+        .main-headline {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            /* Highlight 'Infinite Solutions' */
+            color: #FFC300; 
+        }
+
+        .sub-headline {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: 40px;
+            color: #ccc;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #007AFF; /* Primary Blue Accent */
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.2s;
+            border: 2px solid #007AFF;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        /* --- GENERAL SECTION STYLES --- */
+        section {
+            padding: 80px 0;
+            min-height: 70vh;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #007AFF; /* Section titles in Blue */
+            border-bottom: 3px solid #FFC300;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* --- 2. CORE VALUE STYLES (Grid) --- */
+        #core-value .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background-color: #2D3748; /* Slightly lighter dark background for cards */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            border-bottom: 4px solid #FFC300; /* Gold highlight on hover */
+        }
+
+        .card h3 {
+            color: #FFC300;
+            font-size: 1.4rem;
+        }
+
+        /* --- FOOTER STYLES --- */
+        footer {
+            background-color: #111;
+            padding: 40px 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <section id="hero">
+        <div class="container hero-content text-center">
+            <img src="xenith-global-logo.png" alt="Xenith Global Logo" style="width: 150px; margin-bottom: 20px;">
+
+            <h1 class="main-headline">
+                Your Single Horizon for <span style="color: #FFC300;">Infinite Solutions.</span>
+            </h1>
+            <p class="sub-headline">
+                Strategic Partnerships Across IT, Finance, Healthcare, & Global Trade.
+            </p>
+            <a href="#contact" class="cta-button">START YOUR STRATEGY SESSION</a>
+        </div>
+    </section>
+
+    <section id="core-value" class="text-center">
+        <div class="container">
+            <h2>Unrestricted Service. Focused Results.</h2>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 20px auto 50px;">
+                Xenith Global eliminates the complexity of multi-vendor management, providing expert guidance across every sector critical to your growth.
+            </p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Strategic Consulting</h3>
+                    <p>High-level advisory to align diverse services with your long-term business goals.</p>
+                </div>
+                <div class="card">
+                    <h3>Financial Advisory</h3>
+                    <p>From capital planning to risk management, secure and optimize your financial future.</p>
+                </div>
+                <div class="card">
+                    <h3>Global Trade & Logistics</h3>
+                    <p>Seamlessly navigate international supply chains, compliance, and import/export documentation.</p>
+                </div>
+                <div class="card">
+                    <h3>IT & Digital Core</h3>
+                    <p>Future-proof your business with cutting-edge solutions in cloud, security, and custom software.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="ecosystem" style="background-color: #2D3748;">
+        <div class="container text-center">
+            <h2>Our Integrated Ecosystem</h2>
+            <p>*(This section would feature detailed lists of your services, using the scroll-reveal effect mentioned in the plan)*</p>
+            </div>
+    </section>
+
+    <section id="advantage" class="text-center">
+        <div class="container">
+            <h2>The Xenith Advantage</h2>
+            <p>*(This section would feature Testimonials and animated Metrics)*</p>
+            </div>
+    </section>
+
+    <section id="contact" style="background-color: #333;">
+        <div class="container">
+            <h2 class="text-center">Connect with Xenith Global</h2>
+            <form action="YOUR_FORM_SUBMISSION_URL" method="POST" style="max-width: 600px; margin: 0 auto; display: grid; gap: 15px;">
+                <input type="text" name="name" placeholder="Your Name" required style="padding: 10px; border-radius: 5px; border: 1px solid #555; background-color: #1A202C; color: #F7FAFC;">
+                <input type="email" name="email" placeholder="Your Business Email" required style="padding: 10px; border-radius: 5px; border: 1px solid #555; background-color: #1A202C; color: #F7FAFC;">
+                <select name="service" required style="padding: 10px; border-radius: 5px; border: 1px solid #555; background-color: #1A202C; color: #F7FAFC;">
+                    <option value="">Select Primary Service Needed...</option>
+                    <option value="IT Consulting">IT Consulting</option>
+                    <option value="Financial Advisory">Financial Advisory</option>
+                    <option value="Global Trade">Global Trade / Import-Export</option>
+                    <option value="Healthcare Advisory">Healthcare Advisory</option>
+                    <option value="Other">Other Specialized Service</option>
+                </select>
+                <textarea name="message" rows="4" placeholder="Briefly describe your challenge..." style="padding: 10px; border-radius: 5px; border: 1px solid #555; background-color: #1A202C; color: #F7FAFC;"></textarea>
+                <button type="submit" class="cta-button" style="width: 100%; border: none;">SEND INQUIRY</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2024 Xenith Global. All Rights Reserved.</p>
+            <p>
+                <a href="#" style="color: #007AFF; margin: 0 10px;">LinkedIn</a> | 
+                <a href="#" style="color: #007AFF; margin: 0 10px;">X (Twitter)</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
